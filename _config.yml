@@ -1,0 +1,6 @@
+title: "How to Learn Web Development: A Complete 2027 Roadmap From Zero"
+description: "How to learn web development from zero: a free 2027 roadmap for HTML, CSS, JavaScript, React, TypeScript, Node.js, databases, deployment, testing, accessibility and security, with best free courses, time estimates and project ideas."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
